@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Research Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Medical Research Assistant</h1>
+            <p>Search, summarize, and ask questions about medical research papers</p>
+        </header>
+
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="Search for medical papers (e.g., 'cancer treatment')">
+            <button onclick="searchPapers()">Search</button>
+        </div>
+
+        <div class="results-section" id="resultsSection" style="display: none;">
+            <h2>Search Results</h2>
+            <div id="resultsList"></div>
+        </div>
+
+        <div class="qa-section" id="qaSection" style="display: none;">
+            <h2>Ask a Question</h2>
+            <input type="text" id="questionInput" placeholder="Ask a question about the paper...">
+            <button onclick="askQuestion()">Ask</button>
+            <div id="answerSection"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
